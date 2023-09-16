@@ -4,17 +4,17 @@ This is a raytracer written in C++/SFML for the Epitech second year project. The
 
 ## Summary
 
-[Scenes](https://github.com/EpitechPromo2026/B-OOP-400-REN-4-1-raytracer-jovan.hillion/wiki/Scenes)
+[Scenes](https://github.com/Sinan-Karakaya/Raytracer-cpp/wiki/Scenes)
 
-[Functionalities](https://github.com/EpitechPromo2026/B-OOP-400-REN-4-1-raytracer-jovan.hillion/wiki/Functionalities)
+[Functionalities](https://github.com/Sinan-Karakaya/Raytracer-cpp/wiki/Functionalities)
 
-[LibLoader](https://github.com/EpitechPromo2026/B-OOP-400-REN-4-1-raytracer-jovan.hillion/wiki/LibLoader)
+[LibLoader](https://github.com/Sinan-Karakaya/Raytracer-cpp/wiki/LibLoader)
 
-[Renderer](https://github.com/EpitechPromo2026/B-OOP-400-REN-4-1-raytracer-jovan.hillion/wiki/Renderer)
+[Renderer](https://github.com/Sinan-Karakaya/Raytracer-cpp/wiki/Renderer)
 
-[Textures](https://github.com/EpitechPromo2026/B-OOP-400-REN-4-1-raytracer-jovan.hillion/wiki/Textures)
+[Textures](https://github.com/Sinan-Karakaya/Raytracer-cpp/wiki/Textures)
 
-[Integration](https://github.com/EpitechPromo2026/B-OOP-400-REN-4-1-raytracer-jovan.hillion/wiki/Integration)
+[Integration](https://github.com/Sinan-Karakaya/Raytracer-cpp/wiki/Integration)
 
 ## Authors
 
